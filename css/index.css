@@ -1,0 +1,77 @@
+.hero {
+}
+.hero-conteiner {
+  display: flex;
+  align-items: center;
+  max-width: 1200px;
+  padding: 20px;
+  border-radius: 16px;
+  margin: 60px auto 0 auto;
+  background-color: #f4e3d1;
+}
+.hero-left {
+  padding: 15px;
+}
+.hero-title {
+  font-weight: 700;
+  font-size: 52px;
+  line-height: 1.21429;
+  letter-spacing: -0.03em;
+  color: #361a10;
+}
+.hero-text {
+  margin-top: 8px;
+}
+.hero-btn {
+  font-weight: 500;
+  font-size: 18px;
+  width: 244px;
+  min-height: 48px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  background-color: #bb4100;
+}
+.hero-btn:focus,
+.hero-btn:hover {
+  background-color: #ed661d;
+}
+.hero-right {
+}
+.hero-img {
+  display: block;
+  object-fit: cover;
+  border-radius: 8px;
+}
+/*advantages*/
+.advantages {
+}
+.advantages-conteiner {
+  max-width: 1200px;
+  padding: 0;
+  margin: 60px auto 0 auto;
+}
+.advantages-title {
+  font-weight: 700;
+  font-size: 32px;
+  color: #361a10;
+}
+.advantages-list {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+.advantages-item {
+  width: 384px;
+  border: 1px solid #ead8c7;
+  border-radius: 16px;
+  padding: 16px;
+  background-color: #ffffff;
+}
+.advantages-name {
+}
+.advantages-text {
+}
+.advantages-icon {
+}
