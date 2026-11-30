@@ -2,6 +2,7 @@
 }
 .hero-conteiner {
   display: flex;
+
   align-items: center;
   max-width: 1200px;
   padding: 20px;
@@ -23,6 +24,9 @@
   margin-top: 8px;
 }
 .hero-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   font-weight: 500;
   font-size: 18px;
   width: 244px;
@@ -32,6 +36,7 @@
   border-radius: 8px;
   color: white;
   background-color: #bb4100;
+  transition: background-color 250ms ease;
 }
 .hero-btn:focus,
 .hero-btn:hover {
@@ -59,6 +64,7 @@
 }
 .advantages-list {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   gap: 16px;
 }
@@ -70,8 +76,109 @@
   background-color: #ffffff;
 }
 .advantages-name {
+  text-align: center;
+  margin-bottom: 8px;
+  color: #361a10;
 }
 .advantages-text {
+  text-align: center;
 }
 .advantages-icon {
+  display: block;
+  margin: 0 auto 8px;
+}
+/*goods*/
+.goods {
+}
+.goods-conteiner {
+  width: calc(100% - 30px);
+  max-width: 1200px;
+  padding: 0;
+  margin: 60px auto 0 auto;
+}
+.goods-title {
+  font-weight: 700;
+  font-size: 32px;
+  color: #361a10;
+}
+.goods-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.goods-item {
+  padding: 16px;
+
+  border-radius: 16px;
+  background-color: white;
+}
+.goods-img {
+  display: block;
+  object-fit: cover;
+  aspect-ratio: 2 / 1;
+  border-radius: 10px;
+}
+.goods-name {
+  text-align: center;
+  margin-top: 8px;
+  color: #361a10;
+}
+.goods-text {
+  text-align: center;
+  margin-top: 8px;
+}
+.goods-price {
+  font-weight: 700;
+  font-size: 19px;
+  text-align: center;
+  margin-top: 8px;
+  color: #bb4100;
+}
+/*find*/
+.find {
+}
+.find-conteiner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  padding: 0;
+  margin: 60px auto 0 auto;
+}
+.find-left {
+}
+.find-title {
+  font-weight: 700;
+  font-size: 32px;
+  color: #361a10;
+}
+.find-text {
+  margin-top: 8px;
+}
+.find-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  font-size: 18px;
+  width: 220px;
+  min-height: 48px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 40px;
+  color: white;
+  background-color: #bb4100;
+  transition: background-color 250ms ease;
+}
+.find-btn:focus,
+.find-btn:hover {
+  background-color: #ed661d;
+}
+.find-right {
+}
+.find-img {
+  display: block;
+  border-radius: 10px;
+  object-fit: cover;
+  height: 205px;
 }

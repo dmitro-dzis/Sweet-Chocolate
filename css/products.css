@@ -1,0 +1,54 @@
+.catalog {
+}
+.catalog-conteiner {
+  max-width: 1200px;
+  padding: 0;
+  margin: 60px auto 0 auto;
+}
+.catalog-title {
+  font-weight: 700;
+  font-size: 52px;
+  line-height: 1.21429;
+  letter-spacing: -0.03em;
+  color: #361a10;
+}
+.catalog-description {
+  margin-top: 8px;
+}
+.catalog-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 50px;
+}
+.catalog-item {
+  box-sizing: border-box;
+  width: calc((100% - 15px * 2) / 3);
+  padding: 16px;
+  border-radius: 16px;
+  background-color: white;
+}
+.catalog-img {
+  display: block;
+  object-fit: cover;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+
+  border-radius: 10px;
+}
+.catalog-name {
+  text-align: center;
+  margin-top: 8px;
+  color: #361a10;
+}
+.catalog-text {
+  text-align: center;
+  margin-top: 8px;
+}
+.catalog-price {
+  font-weight: 700;
+  font-size: 19px;
+  text-align: center;
+  margin-top: 8px;
+  color: #bb4100;
+}

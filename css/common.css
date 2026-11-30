@@ -1,3 +1,8 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 body {
   font-family: sans-serif;
   font-size: 16px;
@@ -5,6 +10,7 @@ body {
   line-height: 1.5;
   color: #674638;
   background-color: #fcf5ec;
+  margin: 0;
 }
 main {
 }
@@ -36,7 +42,7 @@ header {
   margin: 0 auto;
 }
 .logo {
-  color: inherit;
+  color: #361A10;
   font-weight: 700;
   font-size: 18px;
   line-height: 1.33;
@@ -76,4 +82,41 @@ header {
   display: block;
   height: 4px;
   background: #923100;
+}
+.footer {
+  margin-top: 60px;
+  background-color: #361a10;
+}
+.footer-conteiner {
+  max-width: 1200px;
+  padding: 30px 15px;
+  margin: 0 auto;
+}
+.footer-up {
+  display: flex;
+  justify-content: space-between;
+}
+.footer-logo {
+  font-size: 17px;
+  font-weight: 700;
+  color: white;
+}
+.footer-email {
+  color: white;
+}
+.footer-bottom {
+  margin-top: 10px;
+}
+.footer-navigation {
+}
+.footer-list {
+  display: flex;
+  gap: 40px;
+}
+.footer-item {
+}
+.footer-link {
+  font-size: 13px;
+  font-weight: 400;
+  color: white;
 }
