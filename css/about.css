@@ -1,0 +1,99 @@
+.about {
+}
+.about-conteiner {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  max-width: 1200px;
+  padding: 0;
+  margin: 60px auto 0 auto;
+}
+.about-left {
+  padding:;
+}
+.about-title {
+  font-weight: 700;
+  font-size: 52px;
+  line-height: 1.21429;
+  letter-spacing: -0.03em;
+  color: #361a10;
+}
+.about-text {
+  font-size: 17px;
+  max-width: 420px;
+  margin-top: 16px;
+}
+.about-right {
+}
+.about-img {
+}
+.cook {
+}
+.cook-conteiner {
+  max-width: 1200px;
+  padding: 0;
+  margin: 60px auto 0 auto;
+}
+.cook-title {
+  font-weight: 700;
+  font-size: 32px;
+  color: #361a10;
+  margin-bottom: 10px;
+}
+.cook-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.cook-item {
+  width: 384px;
+  border: 1px solid #ead8c7;
+  border-radius: 16px;
+  padding: 16px;
+  background-color: #ffffff;
+}
+.cook-name {
+  font-size: 19px;
+  text-align: center;
+  margin-bottom: 8px;
+  color: rgb(54, 26, 16);
+}
+.cook-text {
+  text-align: center;
+  font-size: 17px;
+  color: rgb(54, 26, 16);
+}
+.achievement {
+}
+.achievement-conteiner {
+  max-width: 1200px;
+  padding: 0;
+  margin: 60px auto 0 auto;
+}
+.achievement-title {
+  font-weight: 700;
+  font-size: 32px;
+  color: #361a10;
+  margin-bottom: 10px;
+}
+.achievement-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.achievement-item {
+  width: 384px;
+  border: 1px solid #ead8c7;
+  border-radius: 16px;
+  padding: 10px;
+  background-color: rgb(244, 227, 209);
+}
+.achievement-name {
+  font-size: 34px;
+  font-weight: 700;
+  color: rgb(187, 65, 0);
+}
+.achievement-text {
+  margin-bottom: 8px;
+  color: rgb(54, 26, 16);
+}

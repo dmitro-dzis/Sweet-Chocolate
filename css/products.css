@@ -52,3 +52,37 @@
   margin-top: 8px;
   color: #bb4100;
 }
+.delivery {
+}
+.delivery-conteiner {
+  max-width: 1200px;
+  padding: 0;
+  margin: 60px auto 0 auto;
+}
+.delivery-title {
+  font-weight: 700;
+  font-size: 32px;
+  color: #361a10;
+}
+.delivery-text {
+  margin-top: 8px;
+}
+.delivery-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  font-size: 18px;
+  width: 244px;
+  min-height: 48px;
+  margin-top: 35px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  background-color: #bb4100;
+  transition: background-color 250ms ease;
+}
+.delivery-btn:focus,
+.delivery-btn:hover {
+  background-color: #ed661d;
+}

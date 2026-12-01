@@ -26,11 +26,13 @@ a {
   padding: 0;
   margin: 0;
 }
-ul {
+ul,
+ol {
   list-style-type: none;
   padding: 0;
   margin: 0;
 }
+
 header {
   background-color: #ffffff;
 }
@@ -42,7 +44,7 @@ header {
   margin: 0 auto;
 }
 .logo {
-  color: #361A10;
+  color: #361a10;
   font-weight: 700;
   font-size: 18px;
   line-height: 1.33;
