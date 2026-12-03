@@ -21,16 +21,56 @@
               <a class="header-link" href="./products.html">Каталог</a>
             </li>
             <li class="header-item">
-              <a class="header-link current" href="./about.html">Про нас</a>
+              <a class="header-link" href="./about.html">Про нас</a>
             </li>
             <li class="header-item">
-              <a class="header-link" href="./contacts.html">Контакти</a>
+              <a class="header-link current" href="./contacts.html">Контакти</a>
             </li>
           </ul>
         </nav>
       </div>
     </header>
-    <main></main>
+    <main>
+      <section class="contacts">
+        <div class="contacts-conteiner">
+          <div class="contacts-left"></div>
+          <div class="contacts-right">
+            <form class="contacts-form">
+              <h2 class="form-name">Напишіть нам</h2>
+              <label class="contacts-lable">
+                Ім'я
+                <input
+                  class="contacts-input"
+                  type="text"
+                  name="username"
+                  placeholder="Ваше ім'я"
+                  autocomplete="name"
+                />
+              </label>
+              <label class="contacts-lable">
+                Електронна пошта
+                <input
+                  class="contacts-input"
+                  type="email"
+                  name="email"
+                  placeholder="name@example.com"
+                  autocomplete="email"
+                />
+              </label>
+              <label class="contacts-lable">
+                Повідомлення
+                <textarea
+                  class="contacts-textarea"
+                  name="comment"
+                  placeholder="Ваше повідомлення"
+                ></textarea>
+              </label>
+              <button class="contacts-btn" type="submit">Надіслати</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
     <footer class="footer">
       <div class="footer-conteiner">
         <div class="footer-up">
