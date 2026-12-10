@@ -1,18 +1,50 @@
 .contacts {
 }
 .contacts-conteiner {
+  display: flex;
+  justify-content: space-between;
   max-width: 1200px;
   padding: 0;
   margin: 60px auto 0 auto;
 }
 .contacts-left {
 }
+.contacts-title {
+  font-size: 52px;
+  font-weight: 700;
+  color: rgb(54, 26, 16);
+}
+.contacts-text {
+  width: 420px;
+  margin-top: 10px;
+  font-size: 17px;
+  font-weight: 400;
+  color: rgb(103, 70, 56);
+}
+.contacts-address {
+  font-style: normal;
+}
+.contacts-list {
+}
+.contacts-item {
+  margin-top: 20px;
+}
+.contacts-name {
+  font-size: 17px;
+  font-weight: 700;
+  color: rgb(54, 26, 16);
+}
+.contacts-link {
+  font-size: 17px;
+  font-weight: 400;
+  color: rgb(103, 70, 56);
+}
 .contacts-right {
 }
 .contacts-form {
   display: flex;
   flex-direction: column;
-  max-width: 620px;
+  width: 620px;
   padding: 20px;
   border: 2px solid #eebe9e;
   border-radius: 16px;
